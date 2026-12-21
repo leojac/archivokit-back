@@ -4,7 +4,7 @@ services:
       context: .
       args:
         INSTALL_LIBREOFFICE: ${INSTALL_LIBREOFFICE:-false}
-    image: manejador-archivos-back:local
+    image: archivokit-back:local
     ports:
       - '${APP_PORT:-8000}:8000'
     environment:

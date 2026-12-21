@@ -14,7 +14,7 @@ from fastapi import BackgroundTasks
 
 class Workspace:
     def __init__(self) -> None:
-        self.path = Path(tempfile.mkdtemp(prefix="manejador-"))
+        self.path = Path(tempfile.mkdtemp(prefix="archivokit-"))
         self._keep = False
 
     def defer_cleanup(self, background: BackgroundTasks) -> None:

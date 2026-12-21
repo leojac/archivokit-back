@@ -25,7 +25,7 @@ async def health() -> HealthResponse:
 def ready() -> HealthResponse:
     """Puede atender: hay dónde escribir los temporales, que es su única dependencia."""
     try:
-        with tempfile.TemporaryFile(prefix="manejador-") as probe:
+        with tempfile.TemporaryFile(prefix="archivokit-") as probe:
             probe.write(b"ok")
     except OSError as exc:
         logger.error("No se puede escribir en el directorio temporal: %s", exc)
