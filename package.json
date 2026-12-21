@@ -1,5 +1,5 @@
 {
-  "name": "manejador-archivos-back",
+  "name": "archivokit-back",
   "private": true,
   "type": "module",
   "description": "Scripts de desarrollo del backend (la API es Python/FastAPI).",

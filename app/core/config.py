@@ -11,7 +11,7 @@ from pydantic import Field, field_validator, model_validator
 from pydantic_settings import BaseSettings, NoDecode, SettingsConfigDict
 
 MB = 1024 * 1024
-# El front de manejador_archivos en local (DEV_PORT 5174) y en Docker (APP_PORT 8084).
+# El front de ArchivoKit (archivokit-front) en local (DEV_PORT 5174) y en Docker (APP_PORT 8084).
 DEFAULT_CORS_ORIGINS = (
     "http://localhost:5174",
     "http://127.0.0.1:5174",

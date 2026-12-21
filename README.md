@@ -1,6 +1,6 @@
-# Manejador de archivos
+# ArchivoKit API (archivokit-back)
 
-Backend HTTP con FastAPI que expone las operaciones de imagen, PDF y Word que antes estaban conectadas a la interfaz de escritorio. Sigue el [estándar de backend](docs/estandares-backend.md).
+Backend HTTP de [ArchivoKit](https://github.com/leojac/archivokit-front), con FastAPI, que expone las operaciones de imagen, PDF y Word que antes estaban conectadas a la interfaz de escritorio. Sigue el [estándar de backend](docs/estandares-backend.md).
 
 ## Iniciar
 

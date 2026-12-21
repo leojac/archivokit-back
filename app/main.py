@@ -19,7 +19,7 @@ def create_app() -> FastAPI:
 
     # En producción no se publica la documentación interactiva ni el esquema OpenAPI.
     application = FastAPI(
-        title="Manejador de archivos",
+        title="ArchivoKit API",
         version="1.0.0",
         docs_url=None if settings.is_production else "/docs",
         redoc_url=None if settings.is_production else "/redoc",

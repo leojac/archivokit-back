@@ -1,5 +1,5 @@
 [project]
-name = "manejador-archivos"
+name = "archivokit-back"
 version = "1.0.0"
 description = "API FastAPI para operaciones de imagen, PDF y Word."
 requires-python = ">=3.13"
